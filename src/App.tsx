@@ -12,7 +12,7 @@ import NotFound from './pages/NotFound';
 
 function App() {
   return (
-    <Router>
+    <Router basename={import.meta.env.BASE_URL.replace(/\/$/, '')}>
       <ScrollToTop />
       <div className="flex flex-col min-h-screen bg-gray-50 text-gray-900 font-sans antialiased">
         <Header />
